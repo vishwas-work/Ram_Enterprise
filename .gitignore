@@ -1,0 +1,21 @@
+# Environment files
+.env
+*~
+
+# Cache, logs, and sessions
+writable/cache/*
+writable/logs/*
+writable/session/*
+writable/uploads/*
+!writable/.gitkeep
+
+# Composer dependencies
+vendor/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

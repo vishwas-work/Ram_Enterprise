@@ -1,0 +1,15 @@
+@media (min-width: 1024px){
+    nav.navbar.navbar-default.bootsnav .logo-responsive {
+        display: none;
+    }
+}
+
+@media (max-width: 1023px){
+    nav.navbar.navbar-default.bootsnav .logo.default {
+        display: none;
+    }
+}
+
+small.help-block {
+    color: red;
+}
